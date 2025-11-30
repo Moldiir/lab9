@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<databaseChangeLog
+        xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+        xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+        xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog
+                           https://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+    <changeSet id="insert-items" author="you">
+        <insert tableName="items">
+            <column name="name" value="iPhone"/>
+            <column name="price" value="1000"/>
+            <column name="quantity" value="5"/>
+            <column name="manufacturer_id" value="2"/> <!-- USA -->
+        </insert>
+        <insert tableName="items">
+            <column name="name" value="Notebook"/>
+            <column name="price" value="500"/>
+            <column name="quantity" value="10"/>
+            <column name="manufacturer_id" value="1"/> <!-- Kazakhstan -->
+        </insert>
+    </changeSet>
+</databaseChangeLog>
+
